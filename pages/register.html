@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | L&W</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <header class="header">
+        <navigation class="navbar">
+            <div class="logo">
+                <a href="index.html">L&W</a>
+            </div>
+            <div class="navbar-links">
+                <a href="index.html" class="home">HOME</a>
+                <a href="" class="catalog">CATALOG</a>
+            </div>
+            <div class="navbar-auth">
+                <a href="login.html" class="login">LOGIN</a>
+                <a href="" class="register">REGISTER</a>
+            </div>
+        </navigation>
+    </header>
+
+    <main class="register-card">
+        <div class="register-header">
+            <h1>Register</h1>
+        </div>
+
+        <form action="../assets/php/register.php" method="POST">
+
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" placeholder="Enter Username" required autocomplete="username"/>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter E-mail" required autocomplete="email"/>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Create Password" required autocomplete="new-password"/>
+            </div>
+
+            <div class="form-group">
+                <label for="confirm-pw">Confirm Password</label>
+                <input type="password" id="confirm-pw" name="confirm_password" placeholder="Confirm Password" required autocomplete="new-password"/>
+            </div>
+
+            <button type="submit" class="btn-submit">Register</button>
+        </form>
+        
+        <a href="login.html">Already have an account? Login here.</a>
+
+    </main>
+ 
+
+
+    <footer class="footer">
+        © 2026 L&W Luxury & Woods. All Rights Reserved.
+    </footer>
+</body>
+</html>
